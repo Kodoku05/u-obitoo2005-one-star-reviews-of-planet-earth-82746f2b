@@ -1,4 +1,4 @@
-// Earth's cheek-biting design defect gets worse when the injured cheek swells.
+// Earth's cheek-biting design defect: swelling moves more cheek into range.
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
